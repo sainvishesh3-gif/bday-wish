@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 🎉</title>
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg,#ff6ec4,#7873f5);
+      color:white;
+      text-align:center;
+    }
+    .card{
+      background: rgba(255,255,255,0.15);
+      padding:40px;
+      border-radius:20px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    h1{font-size:42px;margin:0;}
+    p{font-size:18px;margin-top:10px;}
+    .name{font-weight:bold;font-size:22px;}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎂 Happy Birthday 🎉</h1>
+    <p class="name">Dear Best Friend 💖</p>
+    <p>May your day be full of happiness, success and blessings ✨</p>
+  </div>
+</body>
+</html>
